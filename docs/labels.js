@@ -98,6 +98,7 @@
     'git_panel::FocusChanges': 'Focus changed files',
     'workspace::NewFile': 'New file',
     'projects::OpenRecent': 'Open recent project',
+    'git::Worktree': 'Choose Git worktree',
     'tab_switcher::OpenInActivePane': 'Choose open tab',
     'pane::CloseActiveItem': 'Close active tab',
     'git_graph::Open': 'Open Git graph',

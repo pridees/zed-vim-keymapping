@@ -348,6 +348,7 @@
       "space f shift-y": "workspace::CopyPath",
 
       "space f p": "projects::OpenRecent",
+      "space f w": "git::Worktree",
       "space f b": "tab_switcher::OpenInActivePane",
       // Close any active tab, including non-editor and pinned tabs.
       "space b d": ["pane::CloseActiveItem", { "close_pinned": true }],

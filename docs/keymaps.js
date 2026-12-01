@@ -1718,6 +1718,17 @@ window.KEYMAP_DATA = {
       "context": "(VimControl || !vim_mode) && (!Terminal || vi_mode)",
       "group": "Workspace",
       "block": 23,
+      "key": "space f w",
+      "action": "git::Worktree",
+      "label": "Choose Git worktree",
+      "disabled": false,
+      "kind": "bindings"
+    },
+    {
+      "source": "custom",
+      "context": "(VimControl || !vim_mode) && (!Terminal || vi_mode)",
+      "group": "Workspace",
+      "block": 23,
       "key": "space f b",
       "action": "tab_switcher::OpenInActivePane",
       "label": "Choose open tab",
